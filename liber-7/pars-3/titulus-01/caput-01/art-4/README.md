@@ -1,3 +1,3 @@
 # Art. 4
 
-DE PROBATIONIBUS
+De sententia, de eiusdem impugnationibus et exsecutione

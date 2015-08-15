@@ -1,3 +1,3 @@
 # Art. 5
 
-DE SENTENTIA ET APPELLATIONE
+De processu matrimoniali breviore coram Episcopo

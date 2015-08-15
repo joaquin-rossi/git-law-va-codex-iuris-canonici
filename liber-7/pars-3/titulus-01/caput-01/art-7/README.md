@@ -1,3 +1,3 @@
 # Art. 7
 
-NORMAE GENERALES
+Normae generales

@@ -1,3 +1,3 @@
 # Art. 3
 
-DE OFFICIO IUDICUM
+De causae introductione et instructione

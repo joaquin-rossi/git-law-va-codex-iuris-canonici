@@ -1,3 +1,3 @@
 # Art. 2
 
-DE IURE IMPUGNANDI MATRIMONIUM
+De iure impugnandi matrimonium

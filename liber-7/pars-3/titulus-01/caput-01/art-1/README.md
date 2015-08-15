@@ -1,3 +1,3 @@
 # Art. 1
 
-DE FORO COMPETENTI
+De foro competenti et de tribunalibus
